@@ -2,10 +2,8 @@
 
 **Text Candy** is an intelligent desktop application that turns rude or informal emails into polished, professional communications.
 
-![Text Candy Theme](https://via.placeholder.com/800x400?text=Text+Candy+Preview) 
-*(Note: Upload a screenshot here later!)*
 
-## 🚀 Features
+##  Features
 
 *   **Hybrid Intelligence**: Combining Logistic Regression (AI) with Strict Rule-Based Logic for maximum accuracy.
 *   **Tone Selector**: Switch between:
@@ -16,7 +14,7 @@
 *   **Privacy First**: Runs 100% locally on your machine. No cloud uploads.
 *   **Strawberry Theme**: A beautiful, modern UI built with CustomTkinter.
 
-## 🛠️ Installation
+## Installation
 
 1.  Clone this repository.
 2.  Install dependencies:
@@ -28,7 +26,7 @@
     python gui_app.py
     ```
 
-## 🧠 How It Works
+## How It Works
 
 1.  **Vectorizer**: Converts your text into numbers.
 2.  **Analysis**: The AI Model checks for structural elements (Greetings, Closings).
@@ -37,13 +35,13 @@
     *   It scans for "informal" words in its dictionary and swaps them for "polite" ones.
     *   It performs a final "Anti-Duplication" check to ensure no repeated phrases.
 
-## 📂 Project Structure
+##  Project Structure
 
 *   `gui_app.py`: The main application (UI).
 *   `rewriter_logic.py`: The brain (AI + Logic).
 *   `train_model.py`: The script used to train the models.
 *   `dataset.json`: The training data.
 
-## 📜 License
+##  License
 
 This project is open-source. Feel free to fork and sweeten your emails!
