@@ -1,0 +1,66 @@
+[
+    {
+        "text": "hi, do this asap",
+        "greeting": 1,
+        "explicit_request": 0,
+        "context": 0,
+        "sender_identity": 0,
+        "closing": 0
+    },
+    {
+        "text": "Dear Sir, I would like to request approval for my leave because of medical reasons. Regards, Ali",
+        "greeting": 1,
+        "explicit_request": 1,
+        "context": 1,
+        "sender_identity": 1,
+        "closing": 1
+    },
+    {
+        "text": "Please inform me about the status of the application.",
+        "greeting": 0,
+        "explicit_request": 1,
+        "context": 0,
+        "sender_identity": 0,
+        "closing": 0
+    },
+    {
+        "text": "Hello, this email is regarding the upcoming meeting scheduled for Monday.",
+        "greeting": 1,
+        "explicit_request": 0,
+        "context": 1,
+        "sender_identity": 0,
+        "closing": 0
+    },
+    {
+        "text": "Dear Team, I am writing to follow up regarding the issue reported last week. Thank you.",
+        "greeting": 1,
+        "explicit_request": 1,
+        "context": 1,
+        "sender_identity": 0,
+        "closing": 1
+    },
+    {
+        "text": "Can you check this?",
+        "greeting": 0,
+        "explicit_request": 1,
+        "context": 0,
+        "sender_identity": 0,
+        "closing": 0
+    },
+    {
+        "text": "Respected Sir, I request you to review the attached document as it is required for submission. Sincerely, Ahmad",
+        "greeting": 1,
+        "explicit_request": 1,
+        "context": 1,
+        "sender_identity": 1,
+        "closing": 1
+    },
+    {
+        "text": "The system will be down tomorrow due to maintenance.",
+        "greeting": 0,
+        "explicit_request": 0,
+        "context": 1,
+        "sender_identity": 0,
+        "closing": 0
+    }
+]
